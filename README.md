@@ -53,6 +53,8 @@ ufs ls                      # list files; ufs rm <name> deletes one
 
 `ufs` comes from microfs, which `setup.sh` installs. Flashing new firmware erases the files.
 
+`micropython/tools/pyboard.py /dev/ttyACM0 tools/df.py` shows each file's size and the space used and free (about 25 KB in total; files take whole 126-byte chunks).
+
 The scripts in `micropython/examples/` are written for the micro:bit and import `microbit`. This firmware's module is `calliopemini`, and `microbit` is an alias for it, so they run unchanged. All 31 started without errors on a Calliope mini v1.
 
 ### Extra Python packages

@@ -1,6 +1,7 @@
 # Downloaded by setup.sh: toolchain, uv, its Python and cache
 /tools/*
-# ...except the srec_cat stand-in, which is ours
+# ...except our own files
 !/tools/srec_cat
+!/tools/df.py
 /.venv/
 __pycache__/
